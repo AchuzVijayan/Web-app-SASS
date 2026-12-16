@@ -92,6 +92,6 @@ node --check script.js
 
 <div align="center">
 
-**View the site here** : https://**demoflowpilot.netlify.app/
+**View the site here** : https://demoflowpilot.netlify.app/
 
 </div>
