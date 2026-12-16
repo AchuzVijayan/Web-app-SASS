@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="FlowPilot brings your work together with thoughtful AI automation, team collaboration, and smarter scheduling."
+    />
+    <meta name="theme-color" content="#f8f9ff" />
+    <title>FlowPilot — Make work flow</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="FlowPilot home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M7 22.5 15.9 5l3.2 7.1L12 27H7v-4.5Z" fill="currentColor" />
+              <path d="m18.7 14.3 6.1 13H13.4l5.3-13Z" fill="currentColor" opacity=".66" />
+              <path d="M17.3 5H25l-4.5 8.7-3.2-7.1V5Z" fill="currentColor" opacity=".42" />
+            </svg>
+          </span>
+          <span>flowpilot</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#testimonials">Customers</a>
+          <a href="#pricing">Pricing</a>
+          <a class="mobile-nav-cta" href="#pricing">Get started <span aria-hidden="true">↗</span></a>
+        </nav>
+        <a class="button button-dark header-cta" href="#pricing">Get started <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero section-shell" id="top">
+        <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <a class="announcement" href="#features">
+              <span class="announcement-dot"></span>
+              Meet the calmer way to get things done
+              <span class="announcement-arrow" aria-hidden="true">↗</span>
+            </a>
+            <h1>Work Smarter.<br /><span>Automate Everything.</span></h1>
+            <p class="hero-description">
+              Your work, finally in sync. FlowPilot brings your tasks, team, and best ideas together
+              so you can spend less time managing work—and more time moving it forward.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#pricing">Start for free <span aria-hidden="true">↗</span></a>
+              <a class="button button-quiet" href="#how-it-works"><span class="play-icon" aria-hidden="true">▶</span> See how it works</a>
+            </div>
+            <div class="hero-proof">
+              <div class="avatar-stack" aria-hidden="true">
+                <span class="avatar avatar-a">JM</span>
+                <span class="avatar avatar-b">AK</span>
+                <span class="avatar avatar-c">SL</span>
+                <span class="avatar avatar-d">+</span>
+              </div>
+              <div><strong>Loved by 10,000+ teams</strong><span><span aria-hidden="true">★★★★★</span> <i>4.9/5 average rating</i></span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual" role="img" aria-label="Preview of the FlowPilot team workspace">
+            <div class="dashboard-window">
+              <div class="dashboard-topbar">
+                <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                <span class="dashboard-workspace">Northstar Studio <span>⌄</span></span>
+                <div class="dashboard-user">AM</div>
+              </div>
+              <div class="dashboard-body">
+                <aside class="dashboard-sidebar">
+                  <div class="sidebar-logo">N<span>•</span></div>
+                  <div class="sidebar-item sidebar-item-active">⌂</div>
+                  <div class="sidebar-item">▤</div>
+                  <div class="sidebar-item">▦</div>
+                  <div class="sidebar-item">▥</div>
+                  <div class="sidebar-bottom">⚙</div>
+                </aside>
+                <div class="dashboard-content">
+                  <div class="dash-greeting">
+                    <div><span class="dash-eyebrow">MONDAY, OCTOBER 21</span><p class="dash-greeting-title">Good morning, Alex <span>✦</span></p></div>
+                    <span class="dash-add" aria-hidden="true">+</span>
+                  </div>
+                  <div class="dash-summary">
+                    <div><span>Tasks completed</span><strong>24 <small>↗ 18%</small></strong></div>
+                    <div><span>Focus time</span><strong>5.2h <small class="muted-change">this week</small></strong></div>
+                    <div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div>
+                  <div class="dash-section-heading"><p class="dash-section-title">Today’s priorities</p><span>View all <b>→</b></span></div>
+                  <div class="dash-task task-done"><span class="task-check">✓</span><span class="task-name"><strong>Review Q4 campaign brief</strong><small>Marketing · 9:30 AM</small></span><span class="task-avatar task-avatar-purple">JM</span></div>
+                  <div class="dash-task"><span class="task-check"></span><span class="task-name"><strong>Finalize product roadmap</strong><small>Product · 11:00 AM</small></span><span class="task-avatar task-avatar-blue">AK</span></div>
+                  <div class="dash-task"><span class="task-check"></span><span class="task-name"><strong>Send weekly team update</strong><small>Team · 2:00 PM</small></span><span class="task-avatar task-avatar-peach">SL</span></div>
+                  <div class="ai-suggestion"><span class="ai-sparkle">✦</span><span><strong>FlowPilot suggestion</strong><small>You have 45 mins free. Tackle your roadmap review?</small></span><span class="suggestion-arrow">↗</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-note"><span class="note-icon">✦</span><span><strong>Workflow complete</strong><small>All 8 tasks are up to date</small></span><span class="note-check">✓</span></div>
+            <div class="hero-deco hero-deco-one" aria-hidden="true">✳</div>
+            <div class="hero-deco hero-deco-two" aria-hidden="true">✦</div>
+          </div>
+        </div>
+        <div class="container hero-bottom">
+          <p>Built for teams that think bigger</p>
+          <div class="trusted-logos" role="group" aria-label="Trusted by teams at">
+            <span class="logo-word logo-acme">acme</span><span class="logo-word logo-vertex">vertex</span>
+            <span class="logo-word logo-orbit">◉ orbit</span><span class="logo-word logo-layers">▱ layers</span>
+            <span class="logo-word logo-north">northstar</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-features" id="features">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow">LESS BUSYWORK. MORE BIG IDEAS.</span>
+            <h2>Everything clicks<br /><span>when work flows.</span></h2>
+            <p>One thoughtful workspace that takes the busywork off your plate and keeps your best work moving.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card feature-lilac">
+              <div class="feature-icon icon-purple" aria-hidden="true">✦</div>
+              <span class="card-kicker">01 / AUTOMATE</span>
+              <h3>Your AI-powered<br />right hand</h3>
+              <p>Let smart automations handle the follow-ups, handoffs, and little things that add up.</p>
+              <a href="#how-it-works" aria-label="Explore AI-powered automation">Explore automation <span>↗</span></a>
+              <div class="automation-art" aria-hidden="true">
+                <div class="automation-node">✉ <span>New request</span></div><i></i>
+                <div class="automation-node automation-node-ai">✦ <span>FlowPilot AI</span></div><i></i>
+                <div class="automation-node">✓ <span>Task assigned</span></div>
+              </div>
+            </article>
+            <article class="feature-card feature-mint">
+              <div class="feature-icon icon-green" aria-hidden="true">↗</div>
+              <span class="card-kicker">02 / COLLABORATE</span>
+              <h3>Better work<br />happens together</h3>
+              <p>Bring conversations, decisions, and the next step into one shared space.</p>
+              <a href="#how-it-works" aria-label="Explore team collaboration">Meet your new workspace <span>↗</span></a>
+              <div class="collab-art" aria-hidden="true"><div class="collab-card"><span class="collab-avatars">JM&nbsp; AK&nbsp; SL</span><b>Campaign launch</b><small>3 teammates · just now</small><span class="collab-comment">“Looks great — let’s ship it!”</span></div></div>
+            </article>
+            <article class="feature-card feature-blue">
+              <div class="feature-icon icon-blue" aria-hidden="true">▥</div>
+              <span class="card-kicker">03 / GET INSIGHTS</span>
+              <h3>See the whole<br />picture, clearly</h3>
+              <p>Know what’s working with a real-time pulse on your team’s progress.</p>
+              <a href="#how-it-works" aria-label="Explore workflow analytics">See your work in motion <span>↗</span></a>
+              <div class="analytics-art" aria-hidden="true"><div class="analytics-label">Team momentum <strong>↗ 24%</strong></div><div class="analytics-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="analytics-days">M&nbsp;&nbsp; T&nbsp;&nbsp; W&nbsp;&nbsp; T&nbsp;&nbsp; F&nbsp;&nbsp; S&nbsp;&nbsp; S</div></div>
+            </article>
+            <article class="feature-card feature-peach">
+              <div class="feature-icon icon-orange" aria-hidden="true">◷</div>
+              <span class="card-kicker">04 / FIND YOUR FLOW</span>
+              <h3>A calendar that<br />gets your rhythm</h3>
+              <p>Make room for deep work with scheduling that knows your priorities.</p>
+              <a href="#how-it-works" aria-label="Explore smart scheduling">Make time for what matters <span>↗</span></a>
+              <div class="schedule-art" aria-hidden="true"><div><b>10:00</b><span>Focus time</span><i></i></div><div><b>11:30</b><span>Design sync</span><i></i></div><div><b>01:00</b><span>Lunch break</span><i></i></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-how" id="how-it-works">
+        <div class="container how-layout">
+          <div class="how-intro">
+            <span class="eyebrow">YOUR NEW WORKFLOW, IN THREE STEPS</span>
+            <h2>Less setup.<br /><span>More momentum.</span></h2>
+            <p>Getting organized shouldn’t be another project. FlowPilot makes it feel effortless from day one.</p>
+            <a class="text-link" href="#pricing">Find your flow <span>↗</span></a>
+            <div class="how-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="orbit-center"><span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M7 22.5 15.9 5l3.2 7.1L12 27H7v-4.5Z" fill="currentColor"/><path d="m18.7 14.3 6.1 13H13.4l5.3-13Z" fill="currentColor" opacity=".66"/></svg></span></div>
+              <span class="orbit-tag orbit-tag-one">Tasks</span><span class="orbit-tag orbit-tag-two">AI</span><span class="orbit-tag orbit-tag-three">Team</span><span class="orbit-tag orbit-tag-four">Focus</span>
+            </div>
+          </div>
+          <div class="steps-list">
+            <article class="step-item"><span class="step-number">01</span><div><h3>Bring your work together</h3><p>Connect your projects and invite your people. Your team gets one clear home for everything in motion.</p></div><span class="step-symbol">⌘</span></article>
+            <article class="step-item"><span class="step-number">02</span><div><h3>Let AI find your flow</h3><p>FlowPilot learns your rhythm and suggests the right automations, priorities, and moments to focus.</p></div><span class="step-symbol">✦</span></article>
+            <article class="step-item"><span class="step-number">03</span><div><h3>Make meaningful progress</h3><p>See your momentum build, celebrate the wins, and spend more of your day doing your best work.</p></div><span class="step-symbol">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="FlowPilot results">
+        <div class="container stats-grid">
+          <div class="stat-item"><strong>10<span>K+</span></strong><span>people finding their flow</span></div>
+          <div class="stat-item"><strong>50<span>K+</span></strong><span>tasks automated every week</span></div>
+          <div class="stat-item"><strong>95<span>%</span></strong><span>customer satisfaction</span></div>
+          <div class="stat-item"><strong>8<span>hrs</span></strong><span>saved per person, monthly</span></div>
+        </div>
+      </section>
+
+      <section class="section section-testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow">GOOD WORK SPEAKS FOR ITSELF</span>
+            <h2>Teams are finding<br /><span>their flow.</span></h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card"><div class="rating" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“FlowPilot gave us our Mondays back. We spend less time chasing updates and more time making things we’re proud of.”</blockquote><div class="testimonial-person"><span class="person-avatar person-one" aria-hidden="true">MC</span><span><strong>Maya Chen</strong><small>Head of Operations, Atelier</small></span><span class="quote-mark" aria-hidden="true">“</span></div></article>
+            <article class="testimonial-card testimonial-featured"><div class="rating" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“It’s the first tool that feels like it’s working with us, not the other way around. The little AI nudges are genuinely brilliant.”</blockquote><div class="testimonial-person"><span class="person-avatar person-two" aria-hidden="true">JR</span><span><strong>Jordan Rivera</strong><small>Co-founder, Goodside</small></span><span class="quote-mark" aria-hidden="true">“</span></div></article>
+            <article class="testimonial-card"><div class="rating" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our team is finally on the same page. Onboarding was a breeze, and we saw the difference in our very first week.”</blockquote><div class="testimonial-person"><span class="person-avatar person-three" aria-hidden="true">AP</span><span><strong>Amara Patel</strong><small>Product Lead, Northstar</small></span><span class="quote-mark" aria-hidden="true">“</span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pricing" id="pricing">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow">SIMPLE PLANS. ROOM TO GROW.</span>
+            <h2>Big flow, <span>fair price.</span></h2>
+            <p>Start for free. Upgrade when you’re ready. No surprises, ever.</p>
+            <fieldset class="billing-toggle">
+              <legend class="sr-only">Choose billing frequency</legend>
+              <label><input type="radio" name="billing" value="monthly" checked /><span>Monthly</span></label>
+              <label><input type="radio" name="billing" value="yearly" /><span>Yearly <b>Save 20%</b></span></label>
+            </fieldset>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <span class="plan-label">STARTER</span><h3>Find your flow.</h3><p class="plan-description">A fresh start for you and your ideas.</p>
+              <div class="price-line"><span class="currency">$</span><strong data-monthly="0" data-yearly="0">0</strong><span class="price-period">/ month</span></div>
+              <p class="billing-caption" data-monthly-caption="Free forever" data-yearly-caption="Free forever">Free forever</p>
+              <button class="button button-outline" type="button" data-open-signup data-signup-plan="Starter">Get started free</button>
+              <p class="includes-label">THE GOOD STUFF</p>
+              <ul class="plan-features"><li>Up to 3 projects</li><li>Essential task management</li><li>Smart daily planner</li><li>Unlimited collaborators</li></ul>
+            </article>
+            <article class="price-card price-card-featured">
+              <span class="popular-badge">THE FAN FAVORITE</span><span class="plan-label">PROFESSIONAL</span><h3>Make more happen.</h3><p class="plan-description">For small teams ready to move faster.</p>
+              <div class="price-line"><span class="currency">$</span><strong data-monthly="24" data-yearly="19.2">24</strong><span class="price-period">/ user / month</span></div>
+              <p class="billing-caption" data-monthly-caption="Billed monthly" data-yearly-caption="Billed $230.40 yearly">Billed monthly</p>
+              <button class="button button-primary price-cta" type="button" data-open-signup data-signup-plan="Professional">Start 14-day free trial <span aria-hidden="true">↗</span></button>
+              <p class="includes-label">EVERYTHING IN STARTER, PLUS</p>
+              <ul class="plan-features"><li>Unlimited projects &amp; workflows</li><li>AI-powered task automation</li><li>Advanced team analytics</li><li>Priority support</li></ul>
+            </article>
+            <article class="price-card">
+              <span class="plan-label">ENTERPRISE</span><h3>Flow at every scale.</h3><p class="plan-description">More power and care for growing teams.</p>
+              <div class="price-line"><span class="currency">$</span><strong data-monthly="79" data-yearly="63.2">79</strong><span class="price-period">/ user / month</span></div>
+              <p class="billing-caption" data-monthly-caption="Billed monthly" data-yearly-caption="Billed $758.40 yearly">Billed monthly</p>
+              <a class="button button-outline" href="mailto:hello@flowpilot.example?subject=FlowPilot%20Enterprise">Talk to our team <span aria-hidden="true">↗</span></a>
+              <p class="includes-label">EVERYTHING IN PROFESSIONAL, PLUS</p>
+              <ul class="plan-features"><li>Advanced admin &amp; permissions</li><li>Dedicated success partner</li><li>Custom onboarding</li><li>Security you can trust</li></ul>
+            </article>
+          </div>
+          <p class="pricing-footnote">All plans include secure cloud storage, unlimited collaborators, and a little more breathing room.</p>
+        </div>
+      </section>
+
+      <section class="section section-faq" id="faq">
+        <div class="container faq-layout">
+          <div class="faq-intro"><span class="eyebrow">A FEW GOOD QUESTIONS</span><h2>Wondering<br /><span>about something?</span></h2><p>We’re happy to help. If you can’t find what you need, just say hello.</p><a class="text-link" href="mailto:hello@flowpilot.example">Talk to a real human <span>↗</span></a></div>
+          <div class="faq-list">
+            <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">What exactly is FlowPilot?<span class="faq-plus" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-answer-1" hidden><p>FlowPilot is a shared workspace for tasks, team collaboration, scheduling, and helpful AI automations. It brings the moving parts of your work together so your team can focus on what matters.</p></div></article>
+            <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">Can I try FlowPilot before choosing a plan?<span class="faq-plus" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-answer-2" hidden><p>Absolutely. The Starter plan is free to use, and Professional includes a 14-day free trial. You won’t need a credit card to get started.</p></div></article>
+            <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">How does the yearly billing discount work?<span class="faq-plus" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-answer-3" hidden><p>Choose yearly billing and save 20% compared with paying month to month. Your yearly total is shown below each paid plan when you switch the billing option.</p></div></article>
+            <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">Can I change or cancel my plan anytime?<span class="faq-plus" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-answer-4" hidden><p>Yes. You can upgrade, downgrade, or cancel your subscription whenever you need. If you cancel a paid plan, your workspace stays available through the end of your billing period.</p></div></article>
+            <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5">Is our team’s data secure?<span class="faq-plus" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-answer-5" hidden><p>Security is part of the foundation. FlowPilot uses encryption in transit and at rest, and Enterprise includes advanced access controls for teams with additional security needs.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-cta">
+        <div class="container closing-inner"><div><span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to find your flow?</h2><p>Make a little room for the work you love. Start free, and see what clicks.</p></div><a class="button button-light" href="#pricing">Get started for free <span aria-hidden="true">↗</span></a><span class="cta-sparkle cta-sparkle-one" aria-hidden="true">✦</span><span class="cta-sparkle cta-sparkle-two" aria-hidden="true">✳</span></div>
+      </section>
+
+      <dialog class="signup-dialog" id="signup-dialog" aria-labelledby="signup-title" aria-describedby="signup-description">
+        <button class="signup-close" type="button" data-close-signup aria-label="Close signup form">×</button>
+        <span class="eyebrow">YOU'RE ONE STEP AWAY</span>
+        <h2 id="signup-title">Start with FlowPilot</h2>
+        <p id="signup-description">Enter your details to try the signup form.</p>
+        <p class="signup-plan" id="signup-selected-plan">Starter plan</p>
+        <form id="signup-form" aria-labelledby="signup-title" aria-describedby="signup-note">
+          <label for="signup-name">Your name</label>
+          <input id="signup-name" name="name" type="text" autocomplete="name" required />
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" name="email" type="email" autocomplete="email" required />
+          <button class="button button-primary" type="submit">Continue</button>
+        </form>
+        <p class="signup-note" id="signup-note">Demo only: your details stay in this browser. No account is created or information sent.</p>
+        <p class="signup-status" id="signup-status" role="status" aria-live="polite" hidden></p>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand-column"><a class="brand" href="#top" aria-label="FlowPilot home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M7 22.5 15.9 5l3.2 7.1L12 27H7v-4.5Z" fill="currentColor"/><path d="m18.7 14.3 6.1 13H13.4l5.3-13Z" fill="currentColor" opacity=".66"/><path d="M17.3 5H25l-4.5 8.7-3.2-7.1V5Z" fill="currentColor" opacity=".42"/></svg></span><span>flowpilot</span></a><p>A little more flow.<br />A lot more living.</p><a class="footer-email" href="mailto:hello@flowpilot.example">hello@flowpilot.example</a></div>
+        <div class="footer-links"><div><h2>EXPLORE</h2><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQs</a></div><div><h2>THE COMPANY</h2><a href="#top">Our story</a><a href="#testimonials">Customer stories</a><a href="mailto:hello@flowpilot.example">Careers <span class="hiring-tag">WE’RE HIRING</span></a></div><div><h2>SAY HELLO</h2><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.x.com/" target="_blank" rel="noreferrer">X / Twitter <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></div>
+      </div>
+      <div class="container footer-bottom"><span>© <time data-current-year datetime="2026">2026</time> FlowPilot, Inc. Made for better workdays.</span><div><a href="mailto:hello@flowpilot.example?subject=Privacy">Privacy</a><a href="mailto:hello@flowpilot.example?subject=Terms">Terms</a><span>Made with a little ✦</span></div></div>
+    </footer>
+  </body>
+</html>
